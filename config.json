@@ -14,21 +14,21 @@
     "com.google.android.apps.youtube.music": {
       "name": "ytmusic",
       "repo": "MorpheApp/morphe-patches",
-      "branch": "main",
+      "branch": "dev",
       "apkmirror_path": "google-inc/youtube-music",
       "display_name": "YouTube Music"
     },
     "com.reddit.frontpage": {
       "name": "reddit",
       "repo": "MorpheApp/morphe-patches",
-      "branch": "main",
+      "branch": "dev",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
     }
   },
   "cli": {
     "repo": "MorpheApp/morphe-desktop",
-    "branch": "main"
+    "branch": "dev"
   },
   "download_urls": {}
 }
