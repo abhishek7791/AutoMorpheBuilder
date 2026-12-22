@@ -16,7 +16,7 @@
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
       "apkmirror_path": "google-inc/youtube-music",
-      "display_name": "YouTube Music"
+      "display_name": "YouTube Music",
       "pin_version": "9.51.51"
     },
     "com.reddit.frontpage": {
@@ -24,7 +24,7 @@
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
       "apkmirror_path": "redditinc/reddit",
-      "display_name": "Reddit"
+      "display_name": "Reddit",
       "pin_version": "2026.51.0"
     }
   },
