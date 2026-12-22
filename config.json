@@ -17,13 +17,12 @@
       "apkmirror_path": "google-inc/youtube-music",
       "display_name": "YouTube Music"
     },
-    "org.mozilla.firefox": {
-      "name": "firefox",
-      "repo": "heval99/Heval-Morphe-Patches",
+   "com.reddit.frontpage": {
+      "name": "reddit",
+      "repo": "MorpheApp/morphe-patches",
       "branch": "main",
-      "apkmirror_path": "mozilla/firefox",
-      "display_name": "Firefox",
-      "additional_patch_repos": ["d0nj/morphe-patches"]
+      "apkmirror_path": "redditinc/reddit",
+      "display_name": "Reddit"
     },
     "com.flightradar24free": {
       "name": "flightradar24",
