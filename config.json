@@ -9,7 +9,6 @@
       "branch": "dev",
       "apkmirror_path": "google-inc/youtube",
       "display_name": "YouTube"
-      "pin_version": "21.50.524"
     },
     "com.google.android.apps.youtube.music": {
       "name": "ytmusic",
@@ -25,13 +24,6 @@
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
     },
-    "com.flightradar24free": {
-      "name": "flightradar24",
-      "repo": "rushiranpise/morphe-patches",
-      "branch": "main",
-      "apkmirror_path": "flightradar24-ab/flightradar24-flight-tracker-2",
-      "display_name": "Flightradar24"
-    }
   },
   "cli": {
     "repo": "MorpheApp/morphe-desktop",
