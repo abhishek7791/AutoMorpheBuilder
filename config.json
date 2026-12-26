@@ -7,7 +7,6 @@
       "name": "youtube",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
-      "apk_version_mode": "experimental",
       "pin_version": "21.50.524",
       "apkmirror_path": "google-inc/youtube",
       "display_name": "YouTube"
@@ -16,7 +15,6 @@
       "name": "ytmusic",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
-      "apk_version_mode": "experimental",
       "pin_version": "9.51.51",
       "apkmirror_path": "google-inc/youtube-music",
       "display_name": "YouTube Music"
@@ -25,7 +23,6 @@
       "name": "reddit",
       "repo": "MorpheApp/morphe-patches",
       "branch": "dev",
-      "apk_version_mode": "experimental",
       "pin_version": "2026.51.0",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
